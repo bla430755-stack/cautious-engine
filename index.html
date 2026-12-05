@@ -1,1 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="صفحة بحثية تعليمية عن الذكاء الاصطناعي وتطبيقاته ومستقبله.">
+  <title>الذكاء الاصطناعي | مشروع الفرقة الثانية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="القائمة الرئيسية">
+      <a class="brand" href="#home"><span class="brand-mark">AI</span><span>عالم الذكاء الاصطناعي</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">ما هو؟</a></li>
+        <li><a href="#uses">التطبيقات</a></li>
+        <li><a href="#future">المستقبل</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">تقنية تصنع المستقبل</span>
+          <h1>اكتشف عالم <span>الذكاء الاصطناعي</span></h1>
+          <p>تعرف على التقنية التي تساعد الإنسان على التعلم والتحليل والابتكار، وتغيّر طريقة عملنا وحياتنا كل يوم.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">ابدأ الاستكشاف</a>
+            <button class="btn btn-outline" id="welcomeBtn">رسالة ترحيب</button>
+          </div>
+          <p class="welcome-message" id="welcomeMessage" aria-live="polite"></p>
+        </div>
+        <div class="hero-art" aria-label="رسم توضيحي لشبكة رقمية" role="img">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="ai-core">AI</div>
+          <span class="node node-one">✦</span><span class="node node-two">⌘</span>
+          <span class="node node-three">◈</span><span class="node node-four">✧</span>
+          <div class="art-caption">فكرة اليوم<br><strong>إمكانات بلا حدود</strong></div>
+        </div>
+      </div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">01 — التعريف</span>
+        <h2>ما هو الذكاء الاصطناعي؟</h2>
+        <p>هو مجال من علوم الحاسوب يهتم بتطوير أنظمة تستطيع تنفيذ مهام تحتاج عادةً إلى قدرات بشرية، مثل التعلم والاستنتاج وفهم اللغة والتعرف على الصور.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="card-icon">🧠</div><h3>التعلم</h3>
+          <p>تحليل البيانات واكتشاف الأنماط للاستفادة من الخبرات السابقة.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">⚙️</div><h3>حل المشكلات</h3>
+          <p>مساعدة الإنسان في دراسة الخيارات والوصول إلى حلول مناسبة.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">💬</div><h3>فهم اللغة</h3>
+          <p>التعامل مع النصوص والأسئلة والمحادثات بصورة ذكية.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="uses">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">02 — الاستخدامات</span>
+          <h2>أين نستخدم الذكاء الاصطناعي؟</h2>
+          <p>دخلت تطبيقاته مجالات كثيرة، وأصبحت جزءًا من الخدمات والأدوات التي نستخدمها يوميًا.</p>
+        </div>
+        <div class="uses-grid">
+          <article class="use-card"><span>🏥</span><div><h3>الطب</h3><p>المساعدة في تحليل الصور الطبية وتنظيم المعلومات الصحية.</p></div></article>
+          <article class="use-card"><span>🎓</span><div><h3>التعليم</h3><p>تقديم تدريبات ومحتوى تعليمي يتناسب مع احتياجات المتعلم.</p></div></article>
+          <article class="use-card"><span>🚗</span><div><h3>النقل</h3><p>تحليل حركة المرور وتطوير أنظمة مساعدة السائق.</p></div></article>
+          <article class="use-card"><span>🏭</span><div><h3>الصناعة</h3><p>مراقبة الجودة والتنبؤ بالأعطال وتحسين كفاءة الإنتاج.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="future">
+      <div class="future-panel">
+        <div>
+          <span class="eyebrow">03 — نظرة إلى الأمام</span>
+          <h2>المستقبل يحتاج إلى استخدام مسؤول</h2>
+          <p>يمكن للذكاء الاصطناعي أن يفتح فرصًا كبيرة، لكنه يحتاج إلى مراجعة بشرية وحماية للخصوصية وتحقق من دقة النتائج.</p>
+          <button class="btn btn-primary" id="tipsBtn">اعرض نصائح الاستخدام</button>
+        </div>
+        <div class="future-visual"><div class="future-ring">✧</div><span>ابتكار</span><span>معرفة</span><span>مسؤولية</span></div>
+      </div>
+      <div class="tips-box" id="tipsBox" hidden>
+        <h3>نصائح للاستخدام المسؤول</h3>
+        <ul>
+          <li>راجع المعلومات المهمة من مصادر موثوقة.</li>
+          <li>لا تشارك كلمات المرور أو البيانات الشخصية الحساسة.</li>
+          <li>استخدم النتائج كأداة مساعدة، وليس بديلًا عن التفكير البشري.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">ملخص سريع</span>
+          <h2>مميزات وتحديات</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>المميزات</th><th>التحديات</th></tr></thead>
+            <tbody>
+              <tr><td>سرعة معالجة كميات كبيرة من البيانات</td><td>احتمال وجود أخطاء أو تحيز في النتائج</td></tr>
+              <tr><td>المساعدة في إنجاز المهام المتكررة</td><td>الحاجة إلى حماية الخصوصية</td></tr>
+              <tr><td>دعم البحث والتعلم والابتكار</td><td>ضرورة تطوير المهارات ومراجعة المخرجات</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-mark">AI</span><span>عالم الذكاء الاصطناعي</span></a><p>مشروع تعليمي باستخدام HTML وCSS وJavaScript.</p></div>
+      <button class="theme-button" id="themeBtn">☼ تغيير ألوان الصفحة</button>
+      <p class="copyright">© <span id="year"></span> — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
